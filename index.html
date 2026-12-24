@@ -865,6 +865,16 @@
       margin-bottom: auto;
     }
 
+    .footer-link {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+    }
+
+    .fi {
+      margin-top: 3px !important;
+    }
+
     /* ===== RESPONSIVE ===== */
     @media (max-width: 960px) {
 
@@ -920,6 +930,8 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
     rel="stylesheet">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-brands/css/uicons-brands.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
 </head>
 
 <body>
@@ -939,7 +951,7 @@
       </a>
 
       <nav>
-        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#inicio" class="nav-link">Inicio </a>
 
         <div class="dropdown">
           <a href="#informacion" class="nav-link">Información ▾</a>
@@ -1516,16 +1528,16 @@
               <a href="https://wa.me/584160533753?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20alianzas%20y%20patrocinios%20en%20CONECTA%202027."
                 target="_blank" rel="noopener noreferrer" class="btn-primary"
                 style="background: #16A34A; box-shadow: 0 8px 20px rgba(22, 163, 74, 0.25);">
-                WhatsApp
+                <i class="fi fi-brands-whatsapp"></i> WhatsApp
               </a>
               <a href="mailto:congresonacionalconecta@gmail.com?subject=Alianzas%20y%20Patrocinio%20CONECTA%202027"
                 class="btn-primary">
-                Correo Electrónico
+                <i class="fi fi-rr-envelope"></i> Correo Electrónico
               </a>
               <a href="https://instagram.com/congresonacionalconecta" target="_blank" rel="noopener noreferrer"
                 class="btn-primary"
                 style="background: linear-gradient(135deg, #DC2626, #E11D48); box-shadow: 0 8px 20px rgba(220, 38, 38, 0.25);">
-                Instagram
+                <i class="fi fi-brands-instagram"></i> Instagram
               </a>
             </div>
 
@@ -1962,9 +1974,9 @@
         </div>
       </div>
       <div class="footer-links">
-        <a href="mailto:congresonacionalconecta@gmail.com">congresonacionalconecta@gmail.com</a>
-        <a href="https://instagram.com/congresonacionalconecta" target="_blank"
-          rel="noopener">@congresonacionalconecta</a>
+        <a class="footer-link" href="mailto:congresonacionalconecta@gmail.com"><i class="fi fi-rr-envelope"></i> congresonacionalconecta@gmail.com</a>
+        <a class="footer-link" href="https://instagram.com/congresonacionalconecta" target="_blank"
+          rel="noopener"><i class="fi fi-brands-instagram"></i> @congresonacionalconecta</a>
       </div>
     </div>
     <div class="footer-bottom">
